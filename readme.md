@@ -1,6 +1,6 @@
 # Getting Started
 
-Welcome to your new CAP project.
+Welcome to the Cloud-Native Procure-to-Pay (P2P) Approval Dashboard Github repository.
 
 It contains these folders and files, following our recommended project layout:
 

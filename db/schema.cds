@@ -9,7 +9,7 @@ entity PurchaseOrders {
   currency     : String(3);
   status       : String(20) default 'Pending';
   criticality  : Integer default 2; 
-  isPending    : Boolean default true; // <-- ADD THIS LINE
+  isPending    : Boolean default true;
   
   items        : Composition of many PurchaseOrderItems on items.parent = $self;
 }

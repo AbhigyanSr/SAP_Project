@@ -4,7 +4,7 @@ service CatalogService {
     
     @odata.draft.enabled
     entity PurchaseOrders as projection on p2p.PurchaseOrders actions {
-        // UPGRADE: Only users with the 'Manager' role can execute this
+        // Only users with the 'Manager' role can execute this
         @requires: 'Manager'
         @Core.OperationAvailable: in.isPending
         action approve();

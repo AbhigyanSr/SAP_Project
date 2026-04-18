@@ -20,7 +20,7 @@ annotate service.PurchaseOrders with @(
     
     UI.SelectionFields : [ poNumber, vendorName, status ],
 
-    // --- ADDED: The Input Form fields ---
+    // The Input Form fields
     UI.FieldGroup #GeneralInfo : {
         $Type : 'UI.FieldGroupType',
         Data : [
@@ -32,13 +32,13 @@ annotate service.PurchaseOrders with @(
     },
 
     UI.Facets : [
-        // --- ADDED: Tell the Object Page to display the form at the top ---
+        // the Object Page to display the form at the top
         {
             $Type  : 'UI.ReferenceFacet',
             Label  : 'General Information',
             Target : '@UI.FieldGroup#GeneralInfo'
         },
-        // --- EXISTING: The Line Items table below the form ---
+        // The Line Items table below the form
         {
             $Type  : 'UI.ReferenceFacet',
             Label  : 'Order Line Items',
@@ -47,7 +47,7 @@ annotate service.PurchaseOrders with @(
     ]
 );
 
-// --- 3. Sub-Table: The Line Items inside the Detail Page ---
+//Sub-Table: The Line Items inside the Detail Page
 annotate service.PurchaseOrderItems with @(
     UI.LineItem : [
         { $Type : 'UI.DataField', Value : material, Label : 'Material/Description' },
